@@ -1,0 +1,39 @@
+{
+  "date": "2026-08-11",
+  "generated_at": "2026-08-11 19:02:24",
+  "emotion": {
+    "stage": "退潮",
+    "score": 33.89,
+    "sample_count": 5541,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 29.13,
+    "avg_pct": -0.21,
+    "limit_up_count": 58,
+    "big_up_count": 181,
+    "big_down_count": 117,
+    "high_amount_positive_ratio": 34.0,
+    "advice": "情绪偏弱，降低尾盘买入强度，重点防守和等待确认。"
+  },
+  "counts": {
+    "limit_up": 58,
+    "lhb": 73,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-08-11_limit_up.csv",
+    "lhb": "reports/market_intel/2026-08-11_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-08-11_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-08-11_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-08-11_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情已切换到 新浪A股实时行情，前置接口失败 1 次。",
+    "东方财富热股榜 抓取失败：HTTPSConnectionPool(host='emappdata.eastmoney.com', port=443): Max retries exceeded with url: /stockrank/getAllCurrentList (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

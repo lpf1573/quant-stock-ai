@@ -1,0 +1,42 @@
+{
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/bin/**": true,
+    "**/include/**": true,
+    "**/lib/**": true,
+    "**/share/**": true,
+    "**/etc/**": true,
+    "**/__pycache__/**": true,
+    "**/.ipynb_checkpoints/**": true,
+    "**/logs/**": true,
+    "**/output/**": true,
+    "**/backup/**": true
+  },
+  "search.exclude": {
+    "**/bin": true,
+    "**/include": true,
+    "**/lib": true,
+    "**/share": true,
+    "**/etc": true,
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true,
+    "**/logs": true,
+    "**/output": true,
+    "**/backup": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  },
+  "python.analysis.exclude": [
+    "**/bin",
+    "**/include",
+    "**/lib",
+    "**/share",
+    "**/etc",
+    "**/logs",
+    "**/output",
+    "**/backup"
+  ]
+}

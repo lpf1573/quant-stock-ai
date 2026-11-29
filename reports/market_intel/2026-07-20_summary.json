@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-20",
+  "generated_at": "2026-07-20 22:12:09",
+  "emotion": {
+    "stage": "退潮",
+    "score": 12.02,
+    "sample_count": 5527,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 31.46,
+    "avg_pct": -2.45,
+    "limit_up_count": 53,
+    "big_up_count": 271,
+    "big_down_count": 1511,
+    "high_amount_positive_ratio": 42.0,
+    "advice": "情绪偏弱，降低尾盘买入强度，重点防守和等待确认。"
+  },
+  "counts": {
+    "limit_up": 53,
+    "lhb": 143,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-07-20_limit_up.csv",
+    "lhb": "reports/market_intel/2026-07-20_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-07-20_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-07-20_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-07-20_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情已切换到 新浪A股实时行情，前置接口失败 1 次。",
+    "东方财富热股榜 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

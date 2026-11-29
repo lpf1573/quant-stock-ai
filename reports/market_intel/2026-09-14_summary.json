@@ -1,0 +1,38 @@
+{
+  "date": "2026-09-14",
+  "generated_at": "2026-09-14 21:36:10",
+  "emotion": {
+    "stage": "偏暖",
+    "score": 55.11,
+    "sample_count": 5561,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 56.19,
+    "avg_pct": 0.53,
+    "limit_up_count": 55,
+    "big_up_count": 305,
+    "big_down_count": 89,
+    "high_amount_positive_ratio": 46.0,
+    "advice": "情绪可交易，优先选择放量但未明显过热的候选。"
+  },
+  "counts": {
+    "limit_up": 55,
+    "lhb": 84,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 100
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-09-14_limit_up.csv",
+    "lhb": "reports/market_intel/2026-09-14_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-09-14_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-09-14_amount_anomalies.csv",
+    "hot_rank": "reports/market_intel/2026-09-14_hot_rank.csv",
+    "markdown": "reports/market_intel/2026-09-14_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情已切换到 新浪A股实时行情，前置接口失败 1 次。",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

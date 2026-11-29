@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-10",
+  "generated_at": "2026-11-10 22:41:41",
+  "emotion": {
+    "stage": "强修复",
+    "score": 87.2,
+    "sample_count": 5577,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 76.62,
+    "avg_pct": 1.77,
+    "limit_up_count": 93,
+    "big_up_count": 468,
+    "big_down_count": 9,
+    "high_amount_positive_ratio": 78.0,
+    "advice": "情绪偏强，可以提高主线和龙头候选权重，但仍要回避高位加速后的隔日回撤。"
+  },
+  "counts": {
+    "limit_up": 93,
+    "lhb": 58,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 100
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-11-10_limit_up.csv",
+    "lhb": "reports/market_intel/2026-11-10_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-11-10_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-11-10_amount_anomalies.csv",
+    "hot_rank": "reports/market_intel/2026-11-10_hot_rank.csv",
+    "markdown": "reports/market_intel/2026-11-10_market_intel.md"
+  },
+  "errors": [],
+  "notes": []
+}

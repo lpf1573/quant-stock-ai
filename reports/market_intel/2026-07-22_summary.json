@@ -1,0 +1,36 @@
+{
+  "date": "2026-07-22",
+  "generated_at": "2026-07-22 17:26:23",
+  "emotion": {
+    "stage": "退潮",
+    "score": 30.58,
+    "sample_count": 5528,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 27.68,
+    "avg_pct": -0.93,
+    "limit_up_count": 47,
+    "big_up_count": 224,
+    "big_down_count": 249,
+    "high_amount_positive_ratio": 46.0,
+    "advice": "情绪偏弱，降低尾盘买入强度，重点防守和等待确认。"
+  },
+  "counts": {
+    "limit_up": 47,
+    "lhb": 95,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-07-22_limit_up.csv",
+    "lhb": "reports/market_intel/2026-07-22_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-07-22_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-07-22_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-07-22_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "东方财富热股榜 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  ]
+}

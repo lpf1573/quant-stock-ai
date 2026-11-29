@@ -1,0 +1,42 @@
+{
+  "date": "2026-06-30",
+  "generated_at": "2026-06-30 21:03:00",
+  "emotion": {
+    "stage": "偏暖",
+    "score": 65.0,
+    "sample_count": 295,
+    "sample_type": "本地候选样本",
+    "rise_ratio": 83.39,
+    "avg_pct": 5.45,
+    "limit_up_count": 140,
+    "big_up_count": 145,
+    "big_down_count": 1,
+    "high_amount_positive_ratio": 82.0,
+    "advice": "当前使用本地候选样本，不等同全市场宽度。情绪可交易，优先选择放量但未明显过热的候选。"
+  },
+  "counts": {
+    "limit_up": 140,
+    "lhb": 108,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-06-30_limit_up.csv",
+    "lhb": "reports/market_intel/2026-06-30_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-06-30_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-06-30_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-06-30_market_intel.md"
+  },
+  "errors": [
+    "东方财富A股实时行情 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "新浪A股实时行情 抓取失败：('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+  ],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "东方财富热股榜 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "A股实时行情接口不可用，已使用本地最新行情数据兜底计算情绪和成交额异动。",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-16",
+  "generated_at": "2026-10-18 11:45:55",
+  "emotion": {
+    "stage": "震荡",
+    "score": 49.17,
+    "sample_count": 5576,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 59.2,
+    "avg_pct": 0.47,
+    "limit_up_count": 61,
+    "big_up_count": 242,
+    "big_down_count": 163,
+    "high_amount_positive_ratio": 40.0,
+    "advice": "情绪方向不够明确，候选需要叠加复盘胜率和隔日风险过滤。"
+  },
+  "counts": {
+    "limit_up": 61,
+    "lhb": 66,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 100
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-10-16_limit_up.csv",
+    "lhb": "reports/market_intel/2026-10-16_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-10-16_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-10-16_amount_anomalies.csv",
+    "hot_rank": "reports/market_intel/2026-10-16_hot_rank.csv",
+    "markdown": "reports/market_intel/2026-10-16_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情已切换到 新浪A股实时行情，前置接口失败 1 次。",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

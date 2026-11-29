@@ -1,0 +1,41 @@
+{
+  "date": "2026-09-21",
+  "generated_at": "2026-09-21 22:46:32",
+  "emotion": {
+    "stage": "偏暖",
+    "score": 65.0,
+    "sample_count": 12,
+    "sample_type": "本地候选样本",
+    "rise_ratio": 91.67,
+    "avg_pct": 5.11,
+    "limit_up_count": 103,
+    "big_up_count": 7,
+    "big_down_count": 0,
+    "high_amount_positive_ratio": 91.67,
+    "advice": "当前使用本地候选样本，不等同全市场宽度。情绪可交易，优先选择放量但未明显过热的候选。"
+  },
+  "counts": {
+    "limit_up": 103,
+    "lhb": 68,
+    "hot_concepts": 40,
+    "amount_anomalies": 12,
+    "hot_rank": 100
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-09-21_limit_up.csv",
+    "lhb": "reports/market_intel/2026-09-21_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-09-21_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-09-21_amount_anomalies.csv",
+    "hot_rank": "reports/market_intel/2026-09-21_hot_rank.csv",
+    "markdown": "reports/market_intel/2026-09-21_market_intel.md"
+  },
+  "errors": [
+    "东方财富A股实时行情 抓取失败：HTTPSConnectionPool(host='82.push2.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f12&fs=m%3A0+t%3A6%2Cm%3A0+t%3A80%2Cm%3A1+t%3A2%2Cm%3A1+t%3A23%2Cm%3A0+t%3A81+s%3A2048&fields=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf9%2Cf10%2Cf12%2Cf13%2Cf14%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf23%2Cf24%2Cf25%2Cf22%2Cf11%2Cf62%2Cf128%2Cf136%2Cf115%2Cf152 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+    "新浪A股实时行情 抓取失败：No value to decode"
+  ],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情接口不可用，已使用本地最新行情数据兜底计算情绪和成交额异动。",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

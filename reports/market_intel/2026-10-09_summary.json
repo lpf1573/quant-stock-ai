@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-09",
+  "generated_at": "2026-10-09 23:21:15",
+  "emotion": {
+    "stage": "震荡",
+    "score": 53.74,
+    "sample_count": 5572,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 59.15,
+    "avg_pct": 0.69,
+    "limit_up_count": 69,
+    "big_up_count": 325,
+    "big_down_count": 166,
+    "high_amount_positive_ratio": 38.0,
+    "advice": "情绪方向不够明确，候选需要叠加复盘胜率和隔日风险过滤。"
+  },
+  "counts": {
+    "limit_up": 69,
+    "lhb": 82,
+    "hot_concepts": 40,
+    "amount_anomalies": 50,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-10-09_limit_up.csv",
+    "lhb": "reports/market_intel/2026-10-09_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-10-09_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-10-09_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-10-09_market_intel.md"
+  },
+  "errors": [],
+  "notes": [
+    "热门概念已切换到 同花顺热门概念，前置接口失败 1 次。",
+    "A股实时行情已切换到 新浪A股实时行情，前置接口失败 1 次。",
+    "东方财富热股榜 抓取失败：HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/ulist.np/get?ut=f057cbcbce2a86e2866ab8877db1d059&fltt=2&invt=2&fields=f14%2Cf3%2Cf12%2Cf2&secids=1.600418%2C0.300364%2C1.600825%2C0.002709%2C1.600127%2C0.300413%2C0.002242%2C0.002487%2C0.300821%2C0.002733%2C0.300059%2C0.300369%2C0.002212%2C0.001330%2C0.002805%2C1.600621%2C1.600812%2C1.603533%2C1.603200%2C1.601929%2C1.600354%2C1.600176%2C1.601811%2C0.001246%2C0.000892%2C1.601069%2C1.600206%2C1.600241%2C1.601086%2C1.601118%2C1.601595%2C0.002407%2C1.688825%2C1.605577%2C0.002181%2C0.000420%2C0.002912%2C1.600408%2C1.601519%2C1.600371%2C1.605058%2C1.603906%2C1.600478%2C0.002058%2C0.002317%2C0.000710%2C1.600865%2C0.300182%2C0.300750%2C0.300530%2C1.605136%2C0.300308%2C1.601899%2C1.600519%2C1.603232%2C1.603096%2C1.600400%2C1.603101%2C1.600487%2C0.300981%2C1.600207%2C1.603067%2C1.601091%2C0.300058%2C1.600715%2C0.000546%2C0.002675%2C0.002384%2C0.000678%2C0.000636%2C0.002343%2C1.605188%2C0.002074%2C1.601566%2C1.603155%2C1.600843%2C1.600882%2C0.300133%2C1.605399%2C1.600722%2C0.002979%2C1.600629%2C0.000002%2C0.002480%2C1.605287%2C0.002866%2C0.300189%2C1.605168%2C0.002636%2C0.001300%2C0.001336%2C0.300340%2C1.688836%2C0.000736%2C0.002811%2C0.002696%2C0.300450%2C1.603228%2C0.002692%2C1.600664%2C%3Fv%3D08926209912590994 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+    "当前概念备用源缺少涨跌幅热度，概念页仅作为列表参考，不代表真实热门排序。"
+  ]
+}

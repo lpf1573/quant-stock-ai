@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-28",
+  "generated_at": "2026-05-28 21:36:42",
+  "emotion": {
+    "stage": "偏暖",
+    "score": 65.0,
+    "sample_count": 38,
+    "sample_type": "本地候选样本",
+    "rise_ratio": 55.26,
+    "avg_pct": 1.37,
+    "limit_up_count": 102,
+    "big_up_count": 5,
+    "big_down_count": 0,
+    "high_amount_positive_ratio": 55.26,
+    "advice": "当前使用本地候选样本，不等同全市场宽度。情绪可交易，优先选择放量但未明显过热的候选。"
+  },
+  "counts": {
+    "limit_up": 102,
+    "lhb": 90,
+    "hot_concepts": 14,
+    "amount_anomalies": 38,
+    "hot_rank": 0
+  },
+  "files": {
+    "limit_up": "reports/market_intel/2026-05-28_limit_up.csv",
+    "lhb": "reports/market_intel/2026-05-28_lhb.csv",
+    "hot_concepts": "reports/market_intel/2026-05-28_hot_concepts.csv",
+    "amount_anomalies": "reports/market_intel/2026-05-28_amount_anomalies.csv",
+    "hot_rank": null,
+    "markdown": "reports/market_intel/2026-05-28_market_intel.md"
+  },
+  "errors": [
+    "热门概念 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "A股实时行情 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "东方财富热股榜 抓取失败：('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "A股实时行情接口不可用，已使用本地最新行情数据兜底计算情绪和成交额异动。",
+    "热门概念接口不可用，已用本地题材标签和最新行情生成概念热度。"
+  ]
+}

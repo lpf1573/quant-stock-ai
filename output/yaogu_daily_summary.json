@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-29 22:19:50",
+  "total_limit_up": 417,
+  "lhb_limit_up": 18,
+  "top_industry": "半导体",
+  "previous_limit_performance": {
+    "previous_limit_count": 65,
+    "previous_limit_avg_pct": 5.8,
+    "previous_limit_red_ratio": 84.62
+  },
+  "market_emotion": {
+    "stage": "震荡",
+    "score": 46.98,
+    "sample_count": 5580,
+    "sample_type": "全市场实时样本",
+    "rise_ratio": 34.96,
+    "avg_pct": -0.12,
+    "limit_up_count": 55,
+    "big_up_count": 255,
+    "big_down_count": 44,
+    "high_amount_positive_ratio": 58.0,
+    "advice": "情绪方向不够明确，候选需要叠加复盘胜率和隔日风险过滤。"
+  },
+  "files": {
+    "latest_csv": "output/yaogu_daily_top10.csv",
+    "dated_csv": "reports/yaogu_daily/2026-11-27_yaogu_top10.csv",
+    "dated_markdown": "reports/yaogu_daily/2026-11-27_yaogu_top10.md"
+  },
+  "notes": [],
+  "errors": []
+}
